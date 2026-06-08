@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-06-08T12:23:39.685Z",
+  "projectName": "clawmetry-overlay",
+  "publishMode": "overlay",
+  "classification": "overlay",
+  "category": "monitoring-dashboard",
+  "source": {
+    "fullName": "vivekchand/clawmetry",
+    "htmlUrl": "https://github.com/vivekchand/clawmetry",
+    "owner": "vivekchand",
+    "repo": "clawmetry",
+    "license": {
+      "spdxId": "MIT",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "defaultBranch": "main",
+    "pushedAt": "2026-06-08T12:11:24Z",
+    "updatedAt": "2026-06-08T12:11:28Z"
+  },
+  "scores": {
+    "activityScore": 5,
+    "maturityScore": 5,
+    "dependencyComplexityScore": 5,
+    "licenseRiskScore": 5,
+    "adaptationPotentialScore": 5,
+    "totalScore": 25
+  },
+  "signals": {
+    "hasCi": true,
+    "hasTests": true,
+    "hasContributing": true,
+    "hasReadme": true,
+    "hasReleases": true,
+    "estimatedMajorDependencies": 0
+  },
+  "artifactPlan": [
+    "README.md",
+    "ATTRIBUTION.md",
+    "CHANGELOG.md",
+    "RISK.md"
+  ]
+}
